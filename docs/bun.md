@@ -4,7 +4,7 @@
 
 `scripts/bun-launcher.mjs` 是给 Bun 用户的免配置启动路径：在仓库根目录克隆后直接运行，不需要先 `bun install`，也不用安装 Node.js、npm 或 pnpm。
 
-> **边界说明**：这是“用 Bun 引导并打包 dsh-TUI”，不是把上游 DSH 改写成 Bun 原生应用。截至 DSH 0.3.0-rc.2，官方 DSH 的 profile 包解析依赖 Node 内部 loader（`internal/modules/esm/loader` 等），Bun 尚不能直接承载；因此启动器用 Bun 安装依赖、运行构建，再用下载到私有缓存的便携 Node 启动 DSH。**它不会安装或修改系统 Node.js。**
+> **边界说明**：这是“用 Bun 引导并打包 dsh-TUI”，不是把上游 DSH 改写成 Bun 原生应用。截至 DSH 0.3.0-rc.5，官方 DSH 的 profile 包解析依赖 Node 内部 loader（`internal/modules/esm/loader` 等），Bun 尚不能直接承载；因此启动器用 Bun 安装依赖、运行构建，再用下载到私有缓存的便携 Node 启动 DSH。**它不会安装或修改系统 Node.js。**
 
 ## 一键启动
 
@@ -68,7 +68,7 @@ Windows 上可直接运行：
 | `DSH_TUI_BUN_REGISTRY` | Bun 默认 registry | 传给 `bun install --registry` |
 | `DSH_TUI_BUN_NODE_MIRROR` | 官方站，失败后回退 npmmirror | Node.js dist 镜像根地址（如 `https://npmmirror.com/mirrors/node`） |
 | `DSH_TUI_BUN_NODE` | 未设置（自动下载） | 指定已有 Node 可执行文件；仅供开发/排障，不走自动下载 |
-| `DSH_TUI_BUN_DSH_VERSION` | `0.3.0-rc.2` | 覆盖 DSH 版本；会得到另一套缓存 |
+| `DSH_TUI_BUN_DSH_VERSION` | `0.3.0-rc.5` | 覆盖 DSH 版本；会得到另一套缓存 |
 | `DSH_TUI_BUN_NODE_VERSION` | `24.22.3` | 覆盖便携 Node 版本（当前内置校验表只覆盖 24.22.3） |
 
 `dsh-tui-bun` 默认使用独立的 DSH home，所以不会读你 `~/.dsh` 里的会话/登录，也不会破坏它。要迁移就复制对应目录，或将 `DSH_TUI_BUN_HOME` 指向你自己的 DSH home（该 home 的 `profiles/dsh-tui/node_modules` 必须是链接或不存在）。

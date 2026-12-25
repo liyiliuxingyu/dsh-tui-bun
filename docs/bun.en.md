@@ -4,7 +4,7 @@
 
 `scripts/bun-launcher.mjs` is the zero-configuration entry point for Bun users. Run it from a fresh clone: there is no `bun install` step and no need to install Node.js, npm, or pnpm.
 
-> **Scope**: this is a Bun-bootstrapped/packaged dsh-TUI, not a rewrite of upstream DSH onto Bun's JavaScriptCore. As of DSH 0.3.0-rc.2, upstream DSH's profile package resolution relies on Node internals (`internal/modules/esm/loader` and friends) that Bun does not provide. The launcher therefore uses Bun to install dependencies and build its executable, then starts DSH with a private portable Node runtime downloaded into its cache. **It never installs or modifies a system Node.js.**
+> **Scope**: this is a Bun-bootstrapped/packaged dsh-TUI, not a rewrite of upstream DSH onto Bun's JavaScriptCore. As of DSH 0.3.0-rc.5, upstream DSH's profile package resolution relies on Node internals (`internal/modules/esm/loader` and friends) that Bun does not provide. The launcher therefore uses Bun to install dependencies and build its executable, then starts DSH with a private portable Node runtime downloaded into its cache. **It never installs or modifies a system Node.js.**
 
 ## One-command start
 
@@ -68,7 +68,7 @@ On Windows:
 | `DSH_TUI_BUN_REGISTRY` | Bun's registry | Passed to `bun install --registry` |
 | `DSH_TUI_BUN_NODE_MIRROR` | Official host, then npmmirror fallback | Node.js dist mirror root (e.g. `https://npmmirror.com/mirrors/node`) |
 | `DSH_TUI_BUN_NODE` | unset (auto download) | Existing Node executable to use; development/troubleshooting only |
-| `DSH_TUI_BUN_DSH_VERSION` | `0.3.0-rc.2` | Override the DSH version (gets its own cache) |
+| `DSH_TUI_BUN_DSH_VERSION` | `0.3.0-rc.5` | Override the DSH version (gets its own cache) |
 | `DSH_TUI_BUN_NODE_VERSION` | `24.22.3` | Override the portable Node version (checksum pins currently cover 24.22.3) |
 
 `dsh-tui-bun` uses an isolated DSH home by default, so it neither reads nor modifies your `~/.dsh` sessions and login. Copy the relevant directories if you want to migrate, or point `DSH_TUI_BUN_HOME` at your own DSH home (its `profiles/dsh-tui/node_modules` must be a link or absent).

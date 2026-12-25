@@ -49,19 +49,19 @@ check('layout honours cache/home overrides and sanitizes versions', () => {
   const layout = resolveLayout({
     DSH_TUI_BUN_CACHE: '/tmp/cache-root',
     DSH_TUI_BUN_HOME: '/tmp/home-root',
-    DSH_TUI_BUN_DSH_VERSION: '0.3.0-rc.2',
-  }, { platform: process.platform, arch: process.arch, homeDir: '/home/tester', tuiVersion: '0.21.3' })
+    DSH_TUI_BUN_DSH_VERSION: '0.3.0-rc.5',
+  }, { platform: process.platform, arch: process.arch, homeDir: '/home/tester', tuiVersion: '0.21.4' })
   assert.ok(layout.dshHome.endsWith('home-root'))
   assert.equal(layout.profileDir, join(layout.dshHome, 'profiles', 'dsh-tui'))
   assert.equal(layout.nodeVersion, '24.22.3')
-  assert.match(layout.runtimeDir, /0\.21\.3/)
+  assert.match(layout.runtimeDir, /0\.21\.4/)
   assert.equal(layout.tuiEntry, join(layout.tuiRoot, 'bin', 'dsh-tui.js'))
   assert.equal(layout.nodeDir.includes('v24.22.3'), true)
 })
 
 check('profile manifest preserves user plugins and keeps dsh-base first', () => {
-  const fresh = buildProfileManifest(undefined, '0.21.3')
-  assert.deepEqual(fresh.dependencies, { '@deepseek-harness-tui/dsh-tui': '0.21.3' })
+  const fresh = buildProfileManifest(undefined, '0.21.4')
+  assert.deepEqual(fresh.dependencies, { '@deepseek-harness-tui/dsh-tui': '0.21.4' })
   assert.deepEqual(fresh.dsh.profile.bundles, ['@deepseek-ai/dsh-base'])
 
   const existing = {
@@ -69,13 +69,13 @@ check('profile manifest preserves user plugins and keeps dsh-base first', () => 
     dependencies: { '@deepseek-harness-tui/dsh-tui': '0.20.0', 'my-plugin': '1.0.0' },
     dsh: { profile: { bundles: ['my-bundle', '@deepseek-ai/dsh-base'] } },
   }
-  const next = buildProfileManifest(existing, '0.21.3')
+  const next = buildProfileManifest(existing, '0.21.4')
   assert.equal(next.name, 'my-profile')
-  assert.equal(next.dependencies['@deepseek-harness-tui/dsh-tui'], '0.21.3')
+  assert.equal(next.dependencies['@deepseek-harness-tui/dsh-tui'], '0.21.4')
   assert.equal(next.dependencies['my-plugin'], '1.0.0')
   assert.deepEqual(next.dsh.profile.bundles, ['my-bundle', '@deepseek-ai/dsh-base'])
 
-  const prefixed = buildProfileManifest({ dsh: { profile: { bundles: ['my-bundle'] } } }, '0.21.3')
+  const prefixed = buildProfileManifest({ dsh: { profile: { bundles: ['my-bundle'] } } }, '0.21.4')
   assert.deepEqual(prefixed.dsh.profile.bundles, ['@deepseek-ai/dsh-base', 'my-bundle'])
 })
 

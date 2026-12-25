@@ -5,8 +5,8 @@
 ## 上游项目 / Upstream
 
 - **Repository**: [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI)
-- **Snapshot commit**: [`24de0b5bf3bea9ff5b0ed7a8f04e8a62350050ac`](https://github.com/ccch1mneyyy/dsh-TUI/commit/24de0b5bf3bea9ff5b0ed7a8f04e8a62350050ac) (`main`, 2026-12-23)
-- **Version**: `0.21.3`
+- **Snapshot commit**: [`e6502f69d8f4fcccd2775c00c8f7ad07b76313e8`](https://github.com/ccch1mneyyy/dsh-TUI/commit/e6502f69d8f4fcccd2775c00c8f7ad07b76313e8) (`main`, 2026-12-25)
+- **Version**: `0.21.4`
 - **Author / copyright**: chimney ([`ccch1mneyyy`](https://github.com/ccch1mneyyy)) and dsh-TUI contributors
 - **License**: [MIT](LICENSE) — `Copyright (c) 2026, chimney (ccch1mneyyy)`
 
@@ -33,8 +33,8 @@
 
 Bun 启动器首次运行时会从官方 npm registry（或用户指定的镜像）安装并启动这些独立发布的包，它们没有被重新授权，各自保留原始许可证：
 
-- [`@deepseek-ai/dsh`](https://www.npmjs.com/package/@deepseek-ai/dsh) `0.3.0-rc.2`（DeepSeek Harness，上游依赖）
-- [`@deepseek-harness-tui/dsh-tui`](https://www.npmjs.com/package/@deepseek-harness-tui/dsh-tui) `0.21.3`
+- [`@deepseek-ai/dsh`](https://www.npmjs.com/package/@deepseek-ai/dsh) `0.3.0-rc.5`（DeepSeek Harness，上游依赖）
+- [`@deepseek-harness-tui/dsh-tui`](https://www.npmjs.com/package/@deepseek-harness-tui/dsh-tui) `0.21.4`
 - `pnpm` `11.21.0`
 - [Node.js](https://nodejs.org/) `24.22.3`（MIT；由 SHASUMS256 校验后下载到私有缓存，不随本仓库分发）
 

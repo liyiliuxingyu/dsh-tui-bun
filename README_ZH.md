@@ -20,7 +20,7 @@
 
 ## 快速开始
 
-> **社区衍生快照 / Attribution**：本仓库基于 [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) 的提交 [`24de0b5`](https://github.com/ccch1mneyyy/dsh-TUI/commit/24de0b5bf3bea9ff5b0ed7a8f04e8a62350050ac)（v0.21.3）修改，仅新增 Bun 启动器、单文件构建与文档；原项目版权归 chimney 与贡献者所有，继续采用 MIT 许可。详见 [ATTRIBUTION.md](ATTRIBUTION.md)。
+> **社区衍生快照 / Attribution**：本仓库基于 [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) 的提交 [`e6502f69`](https://github.com/ccch1mneyyy/dsh-TUI/commit/e6502f69d8f4fcccd2775c00c8f7ad07b76313e8)（v0.21.4）修改，仅新增 Bun 启动器、单文件构建与文档；原项目版权归 chimney 与贡献者所有，继续采用 MIT 许可。详见 [ATTRIBUTION.md](ATTRIBUTION.md)。
 
 - **Windows 一键安装（x64）**：从 [Releases](https://github.com/ccch1mneyyy/dsh-TUI/releases) 下载 `dsh-tui-setup-win-x64.exe` 双击运行——免管理员、全离线，内置 Node 与 DSH。
 - **Bun 开箱启动器（无需安装 Node.js）**：在仓库根目录运行 `bun scripts/bun-launcher.mjs`（或 `bun run bun:tui`）。首次由 Bun 自动安装 DSH、dsh-TUI、pnpm，并下载校验过的私有便携 Node（不装系统 Node）；`bun run bun:bundle` 可生成单文件 `dist-bun/dsh-tui.exe`。详见 [Bun 启动器](docs/bun.md)。

@@ -19,7 +19,7 @@
 
 ## Quick Start
 
-> **Community derivative / Attribution**: this repository is based on [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) at commit [`24de0b5`](https://github.com/ccch1mneyyy/dsh-TUI/commit/24de0b5bf3bea9ff5b0ed7a8f04e8a62350050ac) (v0.21.3) and adds only the Bun launcher, single-file build, and docs. Original copyright remains with chimney and contributors under the MIT license. See [ATTRIBUTION.md](ATTRIBUTION.md).
+> **Community derivative / Attribution**: this repository is based on [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) at commit [`e6502f69`](https://github.com/ccch1mneyyy/dsh-TUI/commit/e6502f69d8f4fcccd2775c00c8f7ad07b76313e8) (v0.21.4) and adds only the Bun launcher, single-file build, and docs. Original copyright remains with chimney and contributors under the MIT license. See [ATTRIBUTION.md](ATTRIBUTION.md).
 
 - **Windows one-click installer (x64)**: download `dsh-tui-setup-win-x64.exe` from [Releases](https://github.com/ccch1mneyyy/dsh-TUI/releases) — per-user, no admin, fully offline, with Node and DSH bundled.
 - **Bun launcher (no Node.js install)**: from the repository root run `bun scripts/bun-launcher.mjs` (or `bun run bun:tui`). Bun installs DSH, dsh-TUI and pnpm, then downloads a checksum-verified private portable Node runtime (not a system install). `bun run bun:bundle` builds a single-file `dist-bun/dsh-tui.exe`. See [Bun launcher](docs/bun.en.md).

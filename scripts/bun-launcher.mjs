@@ -13,7 +13,7 @@
  * installs or modifies a system Node.js; the runtime and profile live under
  * ~/.cache/dsh-tui-bun and ~/.dsh-tui-bun by default.
  *
- * Why Node at all: as of DSH 0.3.0-rc.2, official upstream DSH needs Node
+ * Why Node at all: as of DSH 0.3.0-rc.5, official upstream DSH needs Node
  * internals that Bun does not provide (profile package-resolution hooks).
  * Bun is used for the launcher, installation and executable packaging; DSH
  * boots with the private portable Node runtime. See docs/bun.md.
@@ -42,8 +42,8 @@ const DSH_PACKAGE = '@deepseek-ai/dsh'
 const DSH_BASE_BUNDLE = '@deepseek-ai/dsh-base'
 
 /** The DSH line this checkout is validated against (package peer range). */
-export const DEFAULT_DSH_VERSION = '0.3.0-rc.2'
-/** Node 24 LTS line accepted by DSH 0.3.0-rc.2's engines range. */
+export const DEFAULT_DSH_VERSION = '0.3.0-rc.5'
+/** Node 24 LTS line accepted by DSH 0.3.0-rc.5's engines range. */
 export const DEFAULT_NODE_VERSION = '24.22.3'
 /** Matches package.json#packageManager; used by /plugin and some update paths. */
 export const DEFAULT_PNPM_VERSION = '11.21.0'
